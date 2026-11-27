@@ -1,0 +1,6 @@
+evidence-*/
+__pycache__/
+*.pyc
+*.tmp
+.tmp/
+.DS_Store
